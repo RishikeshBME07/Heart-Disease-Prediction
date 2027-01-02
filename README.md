@@ -1,24 +1,24 @@
-❤️ Heart Disease Prediction Using Machine Learning
+# ❤️ Heart Disease Prediction Using Machine Learning
 
-📌 Project Overview
+## 📌 Project Overview
 
 This project uses Machine Learning to predict the possibility of heart disease based on patient health data.
 
-🎯 Objectives
+## 🎯 Objectives
 
 - Analyze patient health data.
 - Identify important health-related patterns.
 - Build a Machine Learning prediction model.
 - Evaluate model performance.
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 - Python, Pandas, NumPy
 - Matplotlib, Seaborn
 - Scikit-learn
 - Google Colab, GitHub
 
-🔄 Workflow
+## 🔄 Workflow
 
 1. Data Collection
 2. Data Preprocessing
@@ -27,10 +27,13 @@ This project uses Machine Learning to predict the possibility of heart disease b
 5. Model Evaluation
 6. Prediction
 
-⚠️ Disclaimer
+## 📓 Colab Notebook
+[Open Colab Notebook](UNGA_COLAB_LINK)
+
+## ⚠️ Disclaimer
 
 This project is for educational purposes only and is not intended for medical diagnosis.
 
-👨‍💻 Author
+## 👨‍💻 Author
 
 Rishikesh BME07
