@@ -28,7 +28,7 @@ This project uses Machine Learning to predict the possibility of heart disease b
 6. Prediction
 
 ## 📓 Colab Notebook
-[Open Colab Notebook](UNGA_COLAB_LINK)
+https://colab.research.google.com/drive/13Tkyi0HQ8R6MVD-uUa9UGLiZ3rvIm31x
 
 ## ⚠️ Disclaimer
 
